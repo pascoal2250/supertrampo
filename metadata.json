@@ -1,0 +1,6 @@
+{
+  "name": "SuperTrampo Match & Earn",
+  "description": "Plataforma inteligente de intermediação de serviços com divisão automática de comissões, gamificação de profissionais por IA e programa de afiliados.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
